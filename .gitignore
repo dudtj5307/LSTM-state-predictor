@@ -1,5 +1,12 @@
+# Visual Studio
+.vs/
+.vscode/
+
 # Prerequisites
 *.d
+
+# Build Products
+*build/
 
 # Compiled Object files
 *.slo
